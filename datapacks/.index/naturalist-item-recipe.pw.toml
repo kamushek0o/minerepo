@@ -1,0 +1,34 @@
+filename = 'Naturalist Item Recipe.zip'
+name = 'naturalist item recipe'
+side = 'both'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1'
+
+[download]
+hash = '2ce71e724d0cd6ccc86d24c2791bf180aa4987e42cbb286b038d439c3c1b785c15817594ff1b979c3a413db4464ad62517b6239bf5b582da69fa2a4010cf1795'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/MVim0ofD/versions/j6g3nO1C/Naturalist Item Recipe.zip'
+
+[update.modrinth]
+mod-id = 'MVim0ofD'
+version = 'j6g3nO1C'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'F8BQNPWX'
+type = 'OPTIONAL'
+version = '5VOUtmLM'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fFEIiSDQ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'R2OftAxM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'rex9wwpz'
+type = 'OPTIONAL'
